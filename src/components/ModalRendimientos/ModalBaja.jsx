@@ -18,7 +18,7 @@ const ModalBaja = ({ setModalBajaIsActive, setRemuneratedAccountIsActive }) => {
   const handleDeactivate = () => {
     setRemuneratedAccountIsActive(false);
     setModalBajaIsActive(false);
-    navigate("/");
+    navigate("/banco21");
   };
 
   return (

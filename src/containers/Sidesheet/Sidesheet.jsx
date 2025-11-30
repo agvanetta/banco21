@@ -34,7 +34,7 @@ const Sidesheet = ({ setIsLogin, remuneratedAccountIsActive }) => {
 
   const logout = () => {
     setIsLogin(false);
-    navigate("/");
+    navigate("/banco21");
   };
 
   return (
@@ -45,7 +45,7 @@ const Sidesheet = ({ setIsLogin, remuneratedAccountIsActive }) => {
       <LastConection>Última conexión: 10/11/2025 - 14:32</LastConection>
 
       <Items>
-        <Item onClick={() => goTo("/")}>
+        <Item onClick={() => goTo("/banco21")}>
           <Home size={18} />
           <span>Inicio</span>
         </Item>

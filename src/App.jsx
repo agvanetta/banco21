@@ -12,11 +12,10 @@ function App() {
   if (!isLogin) {
     return <Login setIsLogin={setIsLogin} />;
   }
-
   return (
     <Routes>
       <Route
-        path="/"
+        path="/banco21"
         element={
           <Main
             setIsLogin={setIsLogin}
